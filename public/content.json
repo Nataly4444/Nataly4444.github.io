@@ -134,34 +134,24 @@
       ],
       "screenshots": [
         {
-          "src": "/assets/projects/worldfoundry/00-builder.png",
-          "alt": "WorldFoundry — AI game builder",
-          "caption": "AI game builder"
+          "src": "/assets/projects/worldfoundry/11-sandbox-cave.jpg",
+          "alt": "WorldFoundry — Live sandbox with cave boat scene",
+          "caption": "Live sandbox — cave voyage"
         },
         {
-          "src": "/assets/projects/worldfoundry/02-models.png",
-          "alt": "WorldFoundry — Models and pricing",
-          "caption": "Models and pricing"
+          "src": "/assets/projects/worldfoundry/12-sandbox-dungeon.jpg",
+          "alt": "WorldFoundry — Live sandbox with top-down dungeon",
+          "caption": "Live sandbox — dungeon"
         },
         {
-          "src": "/assets/projects/worldfoundry/08-billing.png",
-          "alt": "WorldFoundry — Compute billing",
-          "caption": "Compute billing"
+          "src": "/assets/projects/worldfoundry/14-product.png",
+          "alt": "WorldFoundry — Product page",
+          "caption": "Product page"
         },
         {
-          "src": "/assets/projects/worldfoundry/09-play.png",
-          "alt": "WorldFoundry — Play downloaded ARK game",
-          "caption": "Play runtime"
-        },
-        {
-          "src": "/assets/projects/worldfoundry/03-privacy.png",
-          "alt": "WorldFoundry — Privacy Policy",
-          "caption": "Privacy Policy"
-        },
-        {
-          "src": "/assets/projects/worldfoundry/04-terms.png",
-          "alt": "WorldFoundry — Terms of Service",
-          "caption": "Terms of Service"
+          "src": "/assets/projects/worldfoundry/13-account-usage.png",
+          "alt": "WorldFoundry — Account model usage and worlds",
+          "caption": "Account & usage"
         }
       ],
       "links": {

@@ -488,8 +488,8 @@ function renderProjectLinks(links, className = 'project-link') {
     .map(([type, url]) => `
       <a href="${url}" class="${className}" target="_blank" rel="noopener noreferrer">
         ${PROJECT_LINK_LABELS[type]}
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M3 3L13 13M13 13V5M13 13H5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <svg width="12" height="12" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6.5 9.5L9.5 6.5M7.2 4.2L8.5 2.9a3.2 3.2 0 1 1 4.5 4.5L11.7 8.7M8.8 11.8L7.5 13.1a3.2 3.2 0 1 1-4.5-4.5L4.3 7.3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
     `).join('');
